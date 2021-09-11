@@ -14,3 +14,7 @@ Then add `~/local/bin` to `PATH`:
 ```bash
 export PATH=$HOME/local/bin:$PATH
 ```
+
+Ref:
+
+https://geekflare.com/curl-installation/
